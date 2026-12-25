@@ -1,0 +1,20 @@
+{
+  "brand": "Sniffspot",
+  "domain": "sniffspot.com",
+  "markets": [
+    "US"
+  ],
+  "jobRole": "Growth Product Manager",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-23T16:00:26.448Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

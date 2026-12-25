@@ -1,0 +1,169 @@
+{
+  "checkedAt": "2026-12-23",
+  "source": "https://sniffspot.com",
+  "sourceRead": "2026-12-23T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 500000,
+  "perkOpens": 24000,
+  "registeredUsers": 500000,
+  "livePerks": 3000,
+  "monthlyVisitors": 346690,
+  "monthlyOpens": 0,
+  "catalogueCount": 7,
+  "top": [
+    [
+      "sniffspot",
+      17060
+    ],
+    [
+      "sniff spot",
+      770
+    ],
+    [
+      "sniffsport",
+      420
+    ],
+    [
+      "sniffspots",
+      440
+    ],
+    [
+      "sniffspot careers dog",
+      130
+    ]
+  ],
+  "issues": [
+    {
+      "id": "membership-price-mismatch",
+      "severity": "high",
+      "url": "https://www.sniffspot.com/",
+      "title": "Homepage says membership starts at $16/month, while the pricing page lists Bronze at $20/month",
+      "titleKo": "홈페이지는 멤버십이 월 $16부터라고 하는데, 가격 페이지의 브론즈는 월 $20",
+      "reproduce": "Load sniffspot.com, scroll to the 'How Membership works' block and read step 3; then open /membership with the default 'Monthly' toggle and read the first tier card.",
+      "reproduceKo": "sniffspot.com을 열어 'How Membership works' 3번 문구를 읽고, 이어서 /membership을 기본 'Monthly' 상태로 열어 첫 번째 티어 카드를 확인.",
+      "observed": "Homepage: 'Membership starts at $16/month after trial.' The /membership monthly cards read Bronze $20/mo (21 credits), Silver $60/mo (64 credits), Gold $120/mo (129 credits); the 'annual / Save 20%' toggle is the only place 20% off appears, so $16 is the annual-billed equivalent with no such qualifier on the homepage.",
+      "observedKo": "홈페이지에는 'Membership starts at $16/month after trial'라고 적혀 있으나, /membership 월간 카드는 브론즈 $20/월(21크레딧), 실버 $60/월(64크레딧), 골드 $120/월(129크레딧)이다. 20% 할인은 상단 'Annual / Save 20%' 토글에만 있고 홈페이지에는 연간 결제 조건이 전혀 표시되지 않는다.",
+      "impact": "Price anchoring gap at the exact moment a trial user decides to convert: they are shown $16, then billed at $20 on monthly. Predictable 'price shock' cancels and refunds at trial end.",
+      "impactKo": "체험이 끝나고 유료 전환을 결심하는 순간 가격 앵커가 어긋난다. $16을 보고 들어왔다가 월 $20이 청구되면서 해지·환불이 발생하기 쉽다.",
+      "recommendation": "Quote the same number in both places, e.g. '$20/mo, or $16/mo billed annually' on the homepage, or default the pricing page to annual.",
+      "recommendationKo": "두 곳 문구를 일치시킬 것. 예: 홈페이지에 '$20/월, 연간 결제 시 월 $16'. 또는 가격 페이지 기본 상태를 연간 결제로.",
+      "screenshot": null
+    },
+    {
+      "id": "most-popular-all-three-tiers",
+      "severity": "high",
+      "url": "https://www.sniffspot.com/membership",
+      "title": "All three membership tiers carry the same 'Most popular' badge",
+      "titleKo": "세 멤버십 티어 모두에 같은 'Most popular' 배지가 붙어 있음",
+      "reproduce": "Open /membership and read the tier cards for Bronze, Silver and Gold (or view the page source and search 'Most popular').",
+      "reproduceKo": "/membership을 열어 브론즈·실버·골드 카드를 읽거나, 페이지 소스에서 'Most popular'를 검색.",
+      "observed": "The string 'Most popular' appears three times in the page HTML, once at the top of each tier card (Bronze $20, Silver $60, Gold $120), while Gold alone keeps 'Best value per credit' and 'Priority support'. The tier chooser below splits same page by frequency: 1-2 visits/mo Bronze, About weekly Silver, Multiple times/week Gold.",
+      "observedKo": "페이지 HTML에 'Most popular'가 세 번 등장하며 브론즈·실버·골드 카드 각각 상단에 하나씩 붙어 있다. 'Best value per credit'와 'Priority support'는 골드에만 있다. 같은 페이지의 티어 안내는 월 1~2회 브론즈, 주 1회 실버, 주 여러 번 골드로 나뉜다.",
+      "impact": "A social-proof badge that sits on every option tells the visitor nothing and reads as a template bug: the default choice becomes 'compare three identical recommendations', raising decision friction on the one page that exists to convert trials.",
+      "impactKo": "추천 배지가 모든 선택지에 붙어 있으면 아무 정보도 주지 못하고 템플릿 오류처럼 보인다. 전환 페이지에서 '셋 다 추천'을 비교하게 만들어 선택 피로를 키운다.",
+      "recommendation": "Badge exactly one tier (Silver, the weekly-habit midpoint) as 'Most popular', drop the badge from the other two, and let Gold keep 'Best value per credit'.",
+      "recommendationKo": "배지는 한 티어(주 1회 습관 사용대인 실버)에만 'Most popular'로 붙이고 나머지 둘에서는 제거할 것. 골드는 'Best value per credit'만 유지.",
+      "screenshot": null
+    },
+    {
+      "id": "credit-expiry-wording",
+      "severity": "medium",
+      "url": "https://www.sniffspot.com/membership",
+      "title": "Credit expiry is described as both '90 days' and '2 months' on the same page",
+      "titleKo": "같은 페이지에서 크레딧 유효기간이 '90일'과 '2개월'로 다르게 안내됨",
+      "reproduce": "Open /membership, read step 3 of 'How Sniffspot Membership works', then the tier cards and the FAQ 'Do credits expire?'.",
+      "reproduceKo": "/membership에서 'How Sniffspot Membership works' 3번과 티어 카드, FAQ 'Do credits expire?'를 차례로 읽기.",
+      "observed": "Step 3: 'You can change or cancel at anytime and credits carry over up to 90 days'. Tier cards: 'Credits valid for 2 months'. FAQ: 'Credits are valid for two more months after they're issued.'",
+      "observedKo": "3번 단계에는 'credits carry over up to 90 days(최대 90일 이월)', 티어 카드에는 'Credits valid for 2 months(2개월 유효)', FAQ에는 'issued 후 2개월'로 적혀 있다.",
+      "impact": "Prepaid credits are the core asset the member buys; two different lifetimes for the same asset invites support tickets and 'use it or lose it' anxiety right before renewal.",
+      "impactKo": "크레딧은 회원이 산 핵심 자산인데 유효기간이 두 가지로 적혀 있으면 문의가 늘고 갱신 직전 '못 쓰면 사라진다'는 불안을 만든다.",
+      "recommendation": "Pick one definition (e.g. '90 days from the date they are issued') and reuse the exact sentence in the step copy, the tier cards and the FAQ.",
+      "recommendationKo": "한 가지 정의(예: '발급일로부터 90일')로 통일해 단계 설명·티어 카드·FAQ에 같은 문장을 그대로 사용.",
+      "screenshot": null
+    },
+    {
+      "id": "signin-wall-before-plan",
+      "severity": "medium",
+      "url": "https://www.sniffspot.com/subscriptions",
+      "title": "'Start free trial' routes signed-out visitors straight to a sign-in wall",
+      "titleKo": "'Start free trial'을 누르면 비로그인 방문자가 곧바로 로그인 벽을 만남",
+      "reproduce": "Request https://www.sniffspot.com/subscriptions without a session and follow the redirect; compare with the /membership page which is public.",
+      "reproduceKo": "세션 없이 https://www.sniffspot.com/subscriptions에 요청해 리디렉트를 따라가고, 공개된 /membership 페이지와 비교.",
+      "observed": "GET /subscriptions returns 302 to https://www.sniffspot.com/users/sign_in ('You need to sign up or sign in before continuing'); the /users/sign_up document ships no visible copy server-side (body text is just 'Sniffspot'). The trial CTAs on the homepage point at /users/sign_up?from=NAVMENU_WEB.",
+      "observedKo": "/subscriptions는 302로 /users/sign_in('You need to sign up or sign in before continuing')에 보내고, /users/sign_up 문서는 서버 렌더 본문이 'Sniffspot' 한 단어뿐이다. 홈페이지 체험 CTA는 /users/sign_up?from=NAVMENU_WEB를 가리킨다.",
+      "impact": "The highest-intent click on the site (trial) hits an account-creation step before the visitor can re-confirm the tier, billing period or credit rules, adding a drop-off point to the activation funnel.",
+      "impactKo": "사이트에서 의도가 가장 높은 클릭(무료체험)이 티어·결제주기·크레딧 규칙을 다시 확인하기도 전에 계정 생성부터 요구해 활성화 퍼널에 이탈 지점을 만든다.",
+      "recommendation": "Serve the tier picker on /subscriptions for signed-out visitors and create the account inside checkout (email + password in one step after plan selection).",
+      "recommendationKo": "/subscriptions을 비로그인 상태에서도 티어 선택 화면으로 보여주고, 플랜 선택 뒤 결제 단계에서 계정을 만들게 할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "about-reviews-unrendered",
+      "severity": "medium",
+      "url": "https://www.sniffspot.com/about",
+      "title": "About and Customer Reviews pages ship no server-rendered copy",
+      "titleKo": "About·Customer reviews 페이지가 서버 렌더 본문 없이 내려옴",
+      "reproduce": "Fetch the page HTML (view-source) for /about and /customer-reviews and strip tags; compare with the homepage and /membership.",
+      "reproduceKo": "/about과 /customer-reviews의 HTML 소스를 받아 태그를 제거해 보고, 홈페이지·/membership과 비교.",
+      "observed": "/about returns a 14,595-character document whose only body text is 'About Us - Sniffspot'; /customer-reviews returns 26 characters of text ('Sniffspot Customer Reviews'). By contrast the homepage yields ~22,000 characters of copy and /membership ~6,500 characters, both fully server-rendered.",
+      "observedKo": "/about은 14,595자 HTML이지만 본문 텍스트가 'About Us - Sniffspot'뿐이고 /customer-reviews는 텍스트가 26자('Sniffspot Customer Reviews')뿐이다. 반면 홈페이지는 약 22,000자, /membership은 약 6,500자의 문구가 서버에서 완전히 렌더링된다.",
+      "impact": "Trust content (who is behind the marketplace, what customers say) is invisible to crawlers and to link previews, on the two URLs most linked from PR and social for a marketplace whose main objection is 'is this safe and real'.",
+      "impactKo": "마켓플레이스의 핵심 불안('안전하고 실제인가')을 해소해 줄 신뢰 콘텐츠가 크롤러와 링크 미리보기에서 보이지 않는 상태다. PR·소셜에서 가장 많이 링크되는 두 URL이다.",
+      "recommendation": "Server-render (or prerender) /about and /customer-reviews with the review count and host stats included in the HTML.",
+      "recommendationKo": "/about과 /customer-reviews를 서버 렌더(또는 프리렌더)하고 후기 수·호스트 수치를 HTML에 포함.",
+      "screenshot": null
+    },
+    {
+      "id": "guessed-urls-404",
+      "severity": "low",
+      "url": "https://www.sniffspot.com/pricing",
+      "title": "The obvious URLs (/pricing, /how-it-works, /mobile-app) all return 404",
+      "titleKo": "당연히 예상되는 URL(/pricing, /how-it-works, /mobile-app)이 모두 404",
+      "reproduce": "Request /pricing, /how-it-works, /become-a-host, /mobile-app, /app on sniffspot.com; the real equivalents are /membership, links from the homepage, /host and the App Store link.",
+      "reproduceKo": "sniffspot.com에서 /pricing, /how-it-works, /become-a-host, /mobile-app, /app를 요청해 보면 모두 404이고, 실제 페이지는 /membership, 홈페이지 내 링크, /host, 앱스토어 링크다.",
+      "observed": "Each of those returned HTTP 404 with the generic 'Sniffspot' shell (93 KB). The working URLs are /membership for pricing, /host for hosting and the footer App Store / Google Play links for the app; the main nav has no 'Pricing' item.",
+      "observedKo": "모두 HTTP 404와 일반 'Sniffspot' 셸(93KB)이 떴다. 실제로는 가격이 /membership, 호스트는 /host, 앱은 푸터의 앱스토어·구글플레이 링크이며 주 내비게이션에는 'Pricing' 항목이 없다.",
+      "impact": "Search and word-of-mouth traffic that guesses the obvious path (pricing, how it works, app) lands on an empty 404 instead of the trial page.",
+      "impactKo": "가격·이용방법·앱 같은 뻔한 경로를 추측해 들어오는 검색·입소문 트래픽이 체험 페이지 대신 빈 404로 떨어진다.",
+      "recommendation": "301-redirect /pricing -> /membership, /how-it-works -> homepage membership section, /become-a-host -> /host, /app -> app store links; add 'Pricing' to the nav.",
+      "recommendationKo": "/pricing→/membership, /how-it-works→홈 멤버십 섹션, /become-a-host→/host, /app→앱스토어로 301 리디렉트하고 내비에 'Pricing'을 추가.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "5-star reviews",
+      "labelKo": "5점 후기",
+      "display": "500,000+",
+      "value": 500000,
+      "sourceUrl": "https://www.sniffspot.com/",
+      "quote": "500,000+ 5-star reviews"
+    },
+    {
+      "label": "App ratings",
+      "labelKo": "앱 평가 수",
+      "display": "4.9 • 24K Ratings",
+      "value": 24000,
+      "sourceUrl": "https://www.sniffspot.com/",
+      "quote": "Download Sniffspot iOS and Android App 4.9 • 24K Ratings (footer badge; App Store page shows 26K Ratings, 4.9)"
+    },
+    {
+      "label": "Host monthly earnings",
+      "labelKo": "호스트 월 최대 수익",
+      "display": "up to $3,000 per month",
+      "value": 3000,
+      "sourceUrl": "https://www.sniffspot.com/host",
+      "quote": "Rent your yard to dogs / Start earning up to $3,000 per month"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "5-star reviews",
+    "registeredUsersKo": "5점 후기",
+    "perkOpensEn": "App ratings",
+    "perkOpensKo": "앱 평가 수",
+    "livePerksEn": "Host monthly earnings",
+    "livePerksKo": "호스트 월 최대 수익",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

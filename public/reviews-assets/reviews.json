@@ -1,0 +1,1440 @@
+{
+  "reviews": [
+    {
+      "id": "tp-6b287823",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrific idea.",
+      "titleI18n": [
+        "Terrific idea.",
+        "훌륭한 아이디어."
+      ],
+      "summary": [
+        "Customer says sign-up was easy and seamless and that the service lets apartment-bound dogs run and have fun.",
+        "가입이 쉽고 매끄러웠으며, 아파트에 갇혀 사는 개들이 뛰어놀 수 있게 해준다고 평가했다."
+      ],
+      "text": "Customer says sign-up was easy and seamless and that the service lets apartment-bound dogs run and have fun.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b2878234be82eddc1dd03ff",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2878234be82eddc1dd03ff",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6b244374",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Easy to use…",
+      "titleI18n": [
+        "Easy to use…",
+        "쓰기 쉬워요…"
+      ],
+      "summary": [
+        "Finds spots near them easily, can filter for what matters to the dog such as fully fenced areas, and uses reviews to decide.",
+        "근처 장소를 쉽게 찾고, 완전히 울타리 친 공간 같은 조건으로 필터링하며, 다른 리뷰를 참고해 결정한다고 말한다."
+      ],
+      "text": "Finds spots near them easily, can filter for what matters to the dog such as fully fenced areas, and uses reviews to decide.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b244374db08116327d82b9b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b244374db08116327d82b9b",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6b2043fa",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Sniffspots have been a dog-saver",
+      "titleI18n": [
+        "Sniffspots have been a dog-saver",
+        "스니프스팟은 우리 개를 살려줬어요"
+      ],
+      "summary": [
+        "Calls the service a dog-saver and says every Sniffspot visited has been a secure, safe place to let the dog play off leash.",
+        "이 서비스가 개를 살렸다고 표현하며, 방문한 스니프스팟 모두 안전하게 목줄을 풀고 놀 수 있는 곳이었다고 전한다."
+      ],
+      "text": "Calls the service a dog-saver and says every Sniffspot visited has been a secure, safe place to let the dog play off leash.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b2043fa38b1a9ce16339f5b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2043fa38b1a9ce16339f5b",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6b26d17a",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Sniffspot host",
+      "titleI18n": [
+        "Sniffspot host",
+        "스니프스팟 호스트"
+      ],
+      "summary": [
+        "A host since March 2025 who has hosted over 700 guests says they have met amazing dogs and owners.",
+        "2025년 3월부터 호스트로 700명 넘는 게스트를 맞았다며, 멋진 개들과 보호자들을 만났다고 전한다."
+      ],
+      "text": "A host since March 2025 who has hosted over 700 guests says they have met amazing dogs and owners.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b26d17adf28cbca9b336146",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b26d17adf28cbca9b336146",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6b1b7037",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Sniffspot is great",
+      "titleI18n": [
+        "Sniffspot is great",
+        "스니프스팟은 정말 좋아요"
+      ],
+      "summary": [
+        "Says the platform is great for people whose dogs have little room to run, and that it beats a dog park because the dog can run freely.",
+        "개가 뛰어놀 공간이 부족한 사람들에게 좋은 플랫폼이며, 자유롭게 뛸 수 있어 도그파크보다 낫다고 평가했다."
+      ],
+      "text": "Says the platform is great for people whose dogs have little room to run, and that it beats a dog park because the dog can run freely.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b1b7037920f29996ace68b3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1b7037920f29996ace68b3",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6b159a6e",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "What a great concept! Love this for my reactive girl.",
+      "titleI18n": [
+        "What a great concept! Love this for my reactive girl.",
+        "정말 좋은 개념이에요! 반응성 강한 우리 아이에게 딱이에요."
+      ],
+      "summary": [
+        "Lives rurally yet struggled to find secure fenced areas; the concept lets them play ball with their reactive dog without interference from other dogs.",
+        "시골에 살아도 안전한 울타리 공간을 찾기 어려웠는데, 반응성이 강한 개와 다른 개 방해 없이 공놀이를 할 수 있다고 말한다."
+      ],
+      "text": "Lives rurally yet struggled to find secure fenced areas; the concept lets them play ball with their reactive dog without interference from other dogs.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b159a6ec75169f77d84724e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b159a6ec75169f77d84724e",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6b255f76",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Sniffspot review by Bowman Family Farm",
+      "titleI18n": [
+        "Sniffspot review by Bowman Family Farm",
+        "보우먼 패밀리 팜의 스니프스팟 후기"
+      ],
+      "summary": [
+        "A host farm enjoys guest feedback and photos of dogs playing, and appreciated Sniffspot support when guests caused trouble.",
+        "호스트 농장은 게스트들의 후기와 개들이 노는 사진을 즐기고, 문제가 생겼을 때 스니프스팟 지원에 감사했다고 전한다."
+      ],
+      "text": "A host farm enjoys guest feedback and photos of dogs playing, and appreciated Sniffspot support when guests caused trouble.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b255f760797b29f7211117f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b255f760797b29f7211117f",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6ae26ca3",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Don’t create a profile unless you want to pay $$$",
+      "titleI18n": [
+        "Don’t create a profile unless you want to pay $$$",
+        "돈 낼 생각 없으면 프로필 만들지 마세요"
+      ],
+      "summary": [
+        "Created an account without using the service and says a visa charge of $84 appeared, calling it a lack of transparency about fees.",
+        "서비스를 쓰지 않고 계정만 만들었는데 비자카드로 84달러가 청구됐다며, 수수료 안내가 불투명하다고 비판했다."
+      ],
+      "text": "Created an account without using the service and says a visa charge of $84 appeared, calling it a lack of transparency about fees.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ae26ca38da3378816b9c242",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae26ca38da3378816b9c242",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6ab2c663",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I have loved Sniffspot for six years…",
+      "titleI18n": [
+        "I have loved Sniffspot for six years…",
+        "6년 동안 스니프스팟을 사랑했는데…"
+      ],
+      "summary": [
+        "A six-year fan says the new membership program is confusing and stressful and left them hundreds of dollars of credits out of pocket after upgrading tiers.",
+        "6년 이용자는 새 멤버십 제도가 혼란스럽고 스트레스라며, 등급을 올리면서 수백 달러어치 크레딧이 묶였다고 말했다."
+      ],
+      "text": "A six-year fan says the new membership program is confusing and stressful and left them hundreds of dollars of credits out of pocket after upgrading tiers.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ab2c663e4da8acfbac87a9f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab2c663e4da8acfbac87a9f",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6aa4e6d5",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible experience",
+      "titleI18n": [
+        "Terrible experience",
+        "끔찍한 경험"
+      ],
+      "summary": [
+        "Says the site locked them out right after sign-up, they could not log back in, and they were charged $200 with no refund.",
+        "가입 직후 계정에서 잠기고 다시 로그인하지 못했으며, 200달러가 청구됐는데 환불도 받지 못했다고 주장한다."
+      ],
+      "text": "Says the site locked them out right after sign-up, they could not log back in, and they were charged $200 with no refund.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aa4e6d508c98ab672c30c54",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa4e6d508c98ab672c30c54",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6aa3fb98",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-09-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The sniff spots themselves were great-…",
+      "titleI18n": [
+        "The sniff spots themselves were great-…",
+        "스니프스팟 자체는 좋았는데…"
+      ],
+      "summary": [
+        "Loved the spots but says cancelling a membership forfeits the credits already paid for.",
+        "장소 자체는 좋았지만 멤버십을 해지하면 이미 결제한 크레딧을 잃게 된다고 비판했다."
+      ],
+      "text": "Loved the spots but says cancelling a membership forfeits the credits already paid for.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aa3fb984f0ce4b3735a15b3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa3fb984f0ce4b3735a15b3",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6a95c0c6",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-31",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Do NOT host for sniffspot",
+      "titleI18n": [
+        "Do NOT host for sniffspot",
+        "스니프스팟 호스트 하지 마세요"
+      ],
+      "summary": [
+        "A host who had no trouble with guests says the company makes it impossible to get paid through its required Stripe setup.",
+        "게스트와는 문제가 없었다는 호스트가, 필수로 쓰는 스트라이프 결제에서 정산을 받기가 불가능할 정도라고 말한다."
+      ],
+      "text": "A host who had no trouble with guests says the company makes it impossible to get paid through its required Stripe setup.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a95c0c606f53d751474fa84",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a95c0c606f53d751474fa84",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6a95a5cd",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-31",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Horrible first experience and there will be no others!",
+      "titleI18n": [
+        "Horrible first experience and there will be no others!",
+        "첫 경험이 끔찍했고 두 번은 없을 거예요!"
+      ],
+      "summary": [
+        "Arrived at the first booked spot and the homeowner had no idea about the booking, so says there should be host verification or confirmation.",
+        "첫 예약 장소에 갔더니 집주인이 예약을 전혀 몰랐다며, 호스트 검증이나 확인 절차가 있어야 한다고 주장했다."
+      ],
+      "text": "Arrived at the first booked spot and the homeowner had no idea about the booking, so says there should be host verification or confirmation.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a95a5cd6fbf4dc7503821b6",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a95a5cd6fbf4dc7503821b6",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6a820d6d",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "⚠️ No Vetting of Locations",
+      "titleI18n": [
+        "⚠️ No Vetting of Locations",
+        "⚠️ 장소 검증이 없습니다"
+      ],
+      "summary": [
+        "Says the dog nearly reached a highway within 15 minutes because of inadequate fencing, and that safe listings are not vetted.",
+        "울타리가 부실해 15분 만에 개가 고속도로에 닿을 뻔했다며, 안전으로 표시된 장소가 검증되지 않는다고 지적했다."
+      ],
+      "text": "Says the dog nearly reached a highway within 15 minutes because of inadequate fencing, and that safe listings are not vetted.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a820d6d76471c46740226cb",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a820d6d76471c46740226cb",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6a69255c",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-07-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Poorly run biz",
+      "titleI18n": [
+        "Poorly run biz",
+        "운영이 엉망인 사업"
+      ],
+      "summary": [
+        "Says last year was great but this year there were only two usable spots in their area while the app kept suggesting faraway cities.",
+        "작년에는 좋았는데 올해는 지역에 쓸 만한 장소가 두 곳뿐이었고, 앱은 먼 도시만 계속 추천했다고 말한다."
+      ],
+      "text": "Says last year was great but this year there were only two usable spots in their area while the app kept suggesting faraway cities.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a69255cc453d3ab22c21967",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a69255cc453d3ab22c21967",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6a619066",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Paying in US Dollars to rent from a Canadian Host in Canada??",
+      "titleI18n": [
+        "Paying in US Dollars to rent from a Canadian Host in Canada??",
+        "캐나다에서 캐나다 호스트에게 미국 달러로 결제??"
+      ],
+      "summary": [
+        "Complains that Canadian listings are shown in one currency but the card is converted to US dollars at a much higher amount, calling the credits system overly complicated.",
+        "캐나다 장소 가격과 실제 카드 청구(미국 달러 환산)가 크게 달라 황당하다며, 멤버십·크레딧 체계가 지나치게 복잡하다고 비판했다."
+      ],
+      "text": "Complains that Canadian listings are shown in one currency but the card is converted to US dollars at a much higher amount, calling the credits system overly complicated.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a619066c2a2720e284f8258",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a619066c2a2720e284f8258",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6a46ebf1",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Double billed me/3 weeks behind in processing customer service issues",
+      "titleI18n": [
+        "Double billed me/3 weeks behind in processing customer service issues",
+        "이중 청구, 고객지원은 3주 지연"
+      ],
+      "summary": [
+        "Was billed $20 twice on consecutive days after a trial and says customer service has no phone line and answers email weeks late.",
+        "체험 후 이틀 연속 20달러씩 두 번 청구됐고, 전화 상담이 없으며 이메일 응답도 몇 주씩 늦는다고 말한다."
+      ],
+      "text": "Was billed $20 twice on consecutive days after a trial and says customer service has no phone line and answers email weeks late.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a46ebf16a74675ca3ab421b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a46ebf16a74675ca3ab421b",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14930832664",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great for City",
+      "titleI18n": [
+        "Great for City",
+        "도시에 딱 좋아요"
+      ],
+      "summary": [
+        "Says the app is great for their two dogs, one of which is reactive and has been attacked at dog parks before.",
+        "반려견 두 마리에게 아주 좋다고 하며, 그중 한 마리는 반응성이 강해 도그파크에서 공격을 당한 적이 있다고 전한다."
+      ],
+      "text": "Says the app is great for their two dogs, one of which is reactive and has been attacked at dog parks before.",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14834313240",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great for road trips",
+      "titleI18n": [
+        "Great for road trips",
+        "장거리 여행에 좋아요"
+      ],
+      "summary": [
+        "Uses Sniffspot on road trips to give the dogs a break from the car and room to run along the route.",
+        "장거리 운전 중 개들에게 휴식과 달릴 공간을 주려고 여행 경로마다 스니프스팟을 이용한다고 말한다."
+      ],
+      "text": "Uses Sniffspot on road trips to give the dogs a break from the car and room to run along the route.",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14821777633",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-11-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Game changer!",
+      "titleI18n": [
+        "Game changer!",
+        "판도를 바꿨다!"
+      ],
+      "summary": [
+        "Their dog became unfriendly with other dogs and the app gave them a safe place to let him run without worry.",
+        "개가 다른 개에게 공격적으로 변했는데, 걱정 없이 뛰어놀 수 있는 안전한 장소를 찾게 해줬다고 말한다."
+      ],
+      "text": "Their dog became unfriendly with other dogs and the app gave them a safe place to let him run without worry.",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14636756944",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-10-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Absolutely love this app!",
+      "titleI18n": [
+        "Absolutely love this app!",
+        "이 앱 정말 사랑해요!"
+      ],
+      "summary": [
+        "An apartment dog owner says the app has given them many chances to let their dogs run free.",
+        "아파트에 사는 견주로서 개들이 자유롭게 뛰어놀 기회를 많이 얻었다고 말한다."
+      ],
+      "text": "An apartment dog owner says the app has given them many chances to let their dogs run free.",
+      "topic": "value",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14925921307",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible support and experience",
+      "titleI18n": [
+        "Terrible support and experience",
+        "형편없는 지원과 경험"
+      ],
+      "summary": [
+        "Calls the support responses unhelpful, slow and canned.",
+        "고객지원 응답이 도움이 안 되고 느리며 정형화된 답변뿐이라고 비판했다."
+      ],
+      "text": "Calls the support responses unhelpful, slow and canned.",
+      "topic": "support",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14924770300",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Monthly Subscription Fee is a Cash Grab",
+      "titleI18n": [
+        "Monthly Subscription Fee is a Cash Grab",
+        "월 구독료는 돈을 걷어가는 수법"
+      ],
+      "summary": [
+        "Says to avoid the company at all costs because of the monthly subscription fee.",
+        "월 구독료 때문에 이 회사를 피하라고 강하게 말한다."
+      ],
+      "text": "Says to avoid the company at all costs because of the monthly subscription fee.",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14876064201",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "App doesn’t allow Apple registration",
+      "titleI18n": [
+        "App doesn’t allow Apple registration",
+        "애플 계정으로 가입이 안 됩니다"
+      ],
+      "summary": [
+        "Signing up with Apple ID throws a 403 error and the support link only goes to the website home page.",
+        "애플 ID로 가입하면 403 오류가 나고, 고객지원 링크는 회사 홈페이지로만 연결된다고 말한다."
+      ],
+      "text": "Signing up with Apple ID throws a 403 error and the support link only goes to the website home page.",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14860024289",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Stupid Subscription model and a terrible AI chat bot",
+      "titleI18n": [
+        "Stupid Subscription model and a terrible AI chat bot",
+        "형편없는 구독 모델과 최악의 AI 챗봇"
+      ],
+      "summary": [
+        "Was charged $60 after a free trial, then found the credits expire within two months, and criticises the app UX and AI chat bot.",
+        "무료 체험 후 60달러가 청구됐고 크레딧이 두 달 안에 소멸한다는 걸 알았다며, 앱 사용성과 AI 챗봇을 비판했다."
+      ],
+      "text": "Was charged $60 after a free trial, then found the credits expire within two months, and criticises the app UX and AI chat bot.",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14847514886",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 2,
+      "date": "2026-11-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Beware of overcharging",
+      "titleI18n": [
+        "Beware of overcharging",
+        "과다 청구 주의하세요"
+      ],
+      "summary": [
+        "Says member discounts were not applied at spots that offered them for two months and support blamed the tester for signing up for a trial.",
+        "회원 할인이 되는 장소에서 두 달간 할인이 적용되지 않았고, 고객지원은 체험 가입 탓이라고만 했다고 말한다."
+      ],
+      "text": "Says member discounts were not applied at spots that offered them for two months and support blamed the tester for signing up for a trial.",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14794286601",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-11-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Double charged me, stole my money",
+      "titleI18n": [
+        "Double charged me, stole my money",
+        "이중 청구로 돈을 가져갔다"
+      ],
+      "summary": [
+        "Says they were double charged, and that when they asked about it their credits were taken and the account cancelled.",
+        "이중 청구를 항의했더니 크레딧을 가져가고 계정을 해지했다며, 영수증이나 거래 내역도 제공하지 않는다고 주장한다."
+      ],
+      "text": "Says they were double charged, and that when they asked about it their credits were taken and the account cancelled.",
+      "topic": "support",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14625095744",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-10-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "charged my card $150.",
+      "titleI18n": [
+        "charged my card $150.",
+        "카드에서 150달러가 빠졌어요"
+      ],
+      "summary": [
+        "Chose a $16 a month package but was charged $150 at once and had no obvious way to cancel.",
+        "월 16달러 요금제를 골랐는데 한 번에 150달러가 청구됐고 취소 방법도 찾기 어려웠다고 말한다."
+      ],
+      "text": "Chose a $16 a month package but was charged $150 at once and had no obvious way to cancel.",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14847604373",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 3,
+      "date": "2026-11-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great platform, predatory subscription",
+      "titleI18n": [
+        "Great platform, predatory subscription",
+        "플랫폼은 좋지만 구독은 약탈적"
+      ],
+      "summary": [
+        "Says cancelling the expensive subscription forfeits remaining credits and there is a cap on how many credits can be held.",
+        "비싼 구독을 해지하면 남은 크레딧을 잃고 보유할 수 있는 크레딧에도 상한이 있다고 지적했다."
+      ],
+      "text": "Says cancelling the expensive subscription forfeits remaining credits and there is a cap on how many credits can be held.",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14720304857",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-10-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Constant cancellations",
+      "titleI18n": [
+        "Constant cancellations",
+        "끊임없는 취소"
+      ],
+      "summary": [
+        "Says Sniffspot lets bookers abuse the cancellation policy by cancelling within 24 hours of a booking.",
+        "예약 24시간 안에도 취소가 가능해 예약자들이 취소 정책을 악용한다고 비판했다."
+      ],
+      "text": "Says Sniffspot lets bookers abuse the cancellation policy by cancelling within 24 hours of a booking.",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14602196602",
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-09-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Credit System",
+      "titleI18n": [
+        "Credit System",
+        "크레딧 시스템"
+      ],
+      "summary": [
+        "Calls the credit and subscription system too confusing for new users and a cash grab.",
+        "크레딧과 구독 시스템이 신규 사용자에게 너무 혼란스럽고 돈을 걷어가는 방식이라고 평가했다."
+      ],
+      "text": "Calls the credit and subscription system too confusing for new users and a cash grab.",
+      "topic": "onboarding",
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "listingUrl": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23"
+    }
+  ],
+  "ratings": [
+    {
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Trustpilot",
+      "rating": 4.4,
+      "reviewCount": 149,
+      "url": "https://www.trustpilot.com/review/www.sniffspot.com",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 14.1,
+        "2": 5.4,
+        "3": 2,
+        "4": 2,
+        "5": 76.5
+      },
+      "notes": "TrustScore 4.4 from 149 reviews (143 in the last 12 months); star breakdown 5:114, 4:3, 3:3, 2:8, 1:21. BBB-style listing category: Dog Trainer. Mentions of the mandatory SniffPass membership dominate the 1-star reviews."
+    },
+    {
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "App Store",
+      "rating": 4.9,
+      "reviewCount": 25894,
+      "url": "https://apps.apple.com/us/app/sniffspot-private-dog-parks/id1437699295",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.9031 from 25,894 ratings (US store, collected 2026-12-23). Recent written reviews skew negative (subscription and billing complaints) even though the cumulative rating is high."
+    },
+    {
+      "companyId": "sniffspot",
+      "company": "Sniffspot",
+      "platform": "Google Play",
+      "rating": 4.59,
+      "reviewCount": 5109,
+      "url": "https://play.google.com/store/apps/details?id=com.sniffspot",
+      "collectedAt": "2026-12-23",
+      "notes": "AggregateRating in Play Store page JSON-LD: 4.5917 from 5,109 ratings."
+    },
+    {
+      "companyId": "sniffspot",
+      "company": "Swimply",
+      "platform": "Trustpilot",
+      "rating": 4.6,
+      "reviewCount": 5454,
+      "url": "https://www.trustpilot.com/review/swimply.com",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 6.1,
+        "2": 1.5,
+        "3": 2.6,
+        "4": 5,
+        "5": 84.8
+      },
+      "notes": "TrustScore 4.6 from 5,454 reviews (5:4625, 4:273, 3:140, 2:82, 1:334). Closest model match: hourly rental of private yards (pools)."
+    },
+    {
+      "companyId": "sniffspot",
+      "company": "Swimply",
+      "platform": "App Store",
+      "rating": 4.81,
+      "reviewCount": 33839,
+      "url": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.8079 from 33,839 ratings."
+    },
+    {
+      "companyId": "sniffspot",
+      "company": "Rover",
+      "platform": "Trustpilot",
+      "rating": 4.5,
+      "reviewCount": 36872,
+      "url": "https://www.trustpilot.com/review/rover.com",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 7,
+        "2": 1.4,
+        "3": 2.3,
+        "4": 5.4,
+        "5": 83.8
+      },
+      "notes": "TrustScore 4.5 from 36,872 reviews (5:30896, 4:1987, 3:865, 2:533, 1:2591). Largest pet-services marketplace; benchmark for marketplace trust and fees."
+    },
+    {
+      "companyId": "sniffspot",
+      "company": "Rover",
+      "platform": "App Store",
+      "rating": 4.89,
+      "reviewCount": 532381,
+      "url": "https://apps.apple.com/us/app/rover-pet-sitters/id547320928",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.886 from 532,381 ratings."
+    },
+    {
+      "companyId": "sniffspot",
+      "company": "Rome",
+      "platform": "App Store",
+      "rating": 4.76,
+      "reviewCount": 85,
+      "url": "https://apps.apple.com/us/app/rome-private-dog-yards/id6446161528",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.76 from 85 ratings. Direct competitor positioned on no-membership, pay-per-visit booking."
+    },
+    {
+      "companyId": "sniffspot",
+      "company": "Rome",
+      "platform": "Google Play",
+      "rating": 3.82,
+      "reviewCount": 28,
+      "url": "https://play.google.com/store/apps/details?id=com.theromeapp",
+      "collectedAt": "2026-12-23",
+      "notes": "AggregateRating in Play Store JSON-LD: 3.8214 from 28 ratings."
+    },
+    {
+      "companyId": "sniffspot",
+      "company": "DogPack",
+      "platform": "App Store",
+      "rating": 4.8,
+      "reviewCount": 1273,
+      "url": "https://apps.apple.com/us/app/dogpack-dog-parks-places/id1586080273",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.7965 from 1,273 ratings. Dog park locator app (public parks), adjacent category."
+    },
+    {
+      "companyId": "sniffspot",
+      "company": "BringFido",
+      "platform": "App Store",
+      "rating": 4.91,
+      "reviewCount": 47208,
+      "url": "https://apps.apple.com/us/app/bringfido/id682820712",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.913 from 47,208 ratings. Pet-friendly travel directory with dog parks."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-23",
+  "officialSources": [
+    {
+      "url": "https://www.sniffspot.com/membership",
+      "type": "official website"
+    },
+    {
+      "url": "https://wellfound.com/jobs/5034768-growth-product-manager",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-6ab43c42",
+      "companyId": "swimply",
+      "company": "Swimply",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "As a host I was terribly disappointed…",
+      "titleI18n": [
+        "As a host I was terribly disappointed…",
+        "호스트로서 정말 실망했습니다…"
+      ],
+      "summary": [
+        "A host cites constant app and website glitches, delayed payouts and a support inbox that only replies that it is three weeks behind.",
+        "호스트가 앱과 웹사이트의 잦은 오류, 정산 지연, 3주 지연 안내만 보내는 고객지원을 비판했다."
+      ],
+      "text": "A host cites constant app and website glitches, delayed payouts and a support inbox that only replies that it is three weeks behind.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ab43c428047e61a7688ae2b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab43c428047e61a7688ae2b",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6ab2ec1c",
+      "companyId": "swimply",
+      "company": "Swimply",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My experience with Swimply was horrendous",
+      "titleI18n": [
+        "My experience with Swimply was horrendous",
+        "스윔플라이 경험은 최악이었습니다"
+      ],
+      "summary": [
+        "Says a host at a teen pool party used a racial slur toward guests, and criticises how the incident was handled.",
+        "십대 수영장 파티에서 호스트가 게스트에게 인종 비하 발언을 했고, 사건 처리도 미흡했다고 비판했다."
+      ],
+      "text": "Says a host at a teen pool party used a racial slur toward guests, and criticises how the incident was handled.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ab2ec1cba866b34cda668fc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab2ec1cba866b34cda668fc",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6aa72034",
+      "companyId": "swimply",
+      "company": "Swimply",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Booked this pool specifically for my…",
+      "titleI18n": [
+        "Booked this pool specifically for my…",
+        "이 수영장을 일부러 예약했는데…"
+      ],
+      "summary": [
+        "Says the host cancelled exactly one hour before a birthday booking, citing pool treatment after a storm.",
+        "호스트가 생일 예약 한 시간 전에 수영장 약품 처리 핑계로 취소했다고 말한다."
+      ],
+      "text": "Says the host cancelled exactly one hour before a birthday booking, citing pool treatment after a storm.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6aa720346ca92c99dc4b7e76",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa720346ca92c99dc4b7e76",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14630921867",
+      "companyId": "swimply",
+      "company": "Swimply",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-10-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unauthorized fees",
+      "titleI18n": [
+        "Unauthorized fees",
+        "무단 수수료"
+      ],
+      "summary": [
+        "Says Swimply keeps a $221 service fee even when a booking is cancelled in time.",
+        "예약을 제때 취소해도 221달러 서비스 수수료를 계속 물린다고 주장한다."
+      ],
+      "text": "Says Swimply keeps a $221 service fee even when a booking is cancelled in time.",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "listingUrl": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14588966446",
+      "companyId": "swimply",
+      "company": "Swimply",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-09-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Waste of time",
+      "titleI18n": [
+        "Waste of time",
+        "시간 낭비"
+      ],
+      "summary": [
+        "Outside big cities, says none of the seven nearby pool listings ever answered messages.",
+        "대도시 밖에서는 근처 7개 수영장 호스트가 메시지에 전혀 답하지 않았다고 말한다."
+      ],
+      "text": "Outside big cities, says none of the seven nearby pool listings ever answered messages.",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "listingUrl": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14537589295",
+      "companyId": "swimply",
+      "company": "Swimply",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-09-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Doesn’t provide premium credits",
+      "titleI18n": [
+        "Doesn’t provide premium credits",
+        "프리미엄 크레딧을 주지 않습니다"
+      ],
+      "summary": [
+        "Says the member premium credits advertised were not given, and customer chat dropped off after saying the account had no credit.",
+        "회원에게 약속한 프리미엄 크레딧이 지급되지 않았고, 채팅 상담은 크레딧이 없다는 말만 하고 끊겼다고 전한다."
+      ],
+      "text": "Says the member premium credits advertised were not given, and customer chat dropped off after saying the account had no credit.",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "listingUrl": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14502125392",
+      "companyId": "swimply",
+      "company": "Swimply",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-09-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "they don’t honor their refund policy",
+      "titleI18n": [
+        "they don’t honor their refund policy",
+        "환불 정책을 지키지 않습니다"
+      ],
+      "summary": [
+        "Booked a week out, cancelled five days ahead, and says the refund came only as credits despite the stated policy.",
+        "일주일 전 예약 후 5일 전 취소했는데, 정책과 달리 환불이 크레딧으로만 됐다고 주장한다."
+      ],
+      "text": "Booked a week out, cancelled five days ahead, and says the refund came only as credits despite the stated policy.",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "listingUrl": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14534842594",
+      "companyId": "swimply",
+      "company": "Swimply",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-09-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible",
+      "titleI18n": [
+        "Terrible",
+        "형편없음"
+      ],
+      "summary": [
+        "Calls the app very buggy and nearly impossible for hosts to manage.",
+        "앱에 버그가 너무 많고 호스트가 관리하기가 거의 불가능하다고 평가했다."
+      ],
+      "text": "Calls the app very buggy and nearly impossible for hosts to manage.",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "listingUrl": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6b2af95b",
+      "companyId": "rover",
+      "company": "Rover",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My pet sitter canceled on Monday…",
+      "titleI18n": [
+        "My pet sitter canceled on Monday…",
+        "펫시터가 월요일에 취소했어요…"
+      ],
+      "summary": [
+        "A sitter cancelled two days before a trip, the reviewer lost $417 on a non-refundable hotel, and was left on hold for over an hour.",
+        "펫시터가 여행 이틀 전 취소해 환불 불가 호텔에 417달러를 잃었고, 전화 상담은 한 시간 넘게 대기했다고 전한다."
+      ],
+      "text": "A sitter cancelled two days before a trip, the reviewer lost $417 on a non-refundable hotel, and was left on hold for over an hour.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b2af95bdaf547a5a13eca8e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2af95bdaf547a5a13eca8e",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6b2a9863",
+      "companyId": "rover",
+      "company": "Rover",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "STAY WELL CLEAR",
+      "titleI18n": [
+        "STAY WELL CLEAR",
+        "아예 멀리하세요"
+      ],
+      "summary": [
+        "Says the phone number goes to voicemail and no one calls back after a refund dispute.",
+        "환불 분쟁 후 전화를 걸면 음성사서함으로 가고 아무도 다시 연락하지 않는다고 말한다."
+      ],
+      "text": "Says the phone number goes to voicemail and no one calls back after a refund dispute.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b2a98638f00c3528abe58a2",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2a98638f00c3528abe58a2",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6b2a2392",
+      "companyId": "rover",
+      "company": "Rover",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Rover charged me an $11 service fee…",
+      "titleI18n": [
+        "Rover charged me an $11 service fee…",
+        "로버가 11달러 서비스 수수료를 받았어요…"
+      ],
+      "summary": [
+        "Says an $11 service fee was charged even though the site advertises that all fees are included.",
+        "모든 수수료가 포함이라고 안내하면서 11달러 서비스 수수료를 청구했다고 비판했다."
+      ],
+      "text": "Says an $11 service fee was charged even though the site advertises that all fees are included.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2a2392f838a6356eb90bff",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2a2392f838a6356eb90bff",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6b293e46",
+      "companyId": "rover",
+      "company": "Rover",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible",
+      "titleI18n": [
+        "Terrible",
+        "형편없음"
+      ],
+      "summary": [
+        "Cancelled within 24 hours and five days before the visit, yet only got a 50 percent refund under the sitter cancellation policy.",
+        "방문 5일 전, 예약 24시간 안에 취소했는데 펫시터 취소 정책 때문에 50퍼센트만 환불됐다고 말한다."
+      ],
+      "text": "Cancelled within 24 hours and five days before the visit, yet only got a 50 percent refund under the sitter cancellation policy.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b293e46eb6987227ffdeafd",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b293e46eb6987227ffdeafd",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14932289968",
+      "companyId": "rover",
+      "company": "Rover",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No show",
+      "titleI18n": [
+        "No show",
+        "노쇼"
+      ],
+      "summary": [
+        "A sitter told them to cancel and did not show up the day before a trip, and they got only half their money back.",
+        "펫시터가 취소하라고 하고 출발 전날 나타나지 않았으며, 환불도 절반만 받았다고 말한다."
+      ],
+      "text": "A sitter told them to cancel and did not show up the day before a trip, and they got only half their money back.",
+      "topic": "reliability",
+      "url": "https://apps.apple.com/us/app/rover-pet-sitters/id547320928",
+      "listingUrl": "https://apps.apple.com/us/app/rover-pet-sitters/id547320928",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14922681043",
+      "companyId": "rover",
+      "company": "Rover",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "SCAMERS",
+      "titleI18n": [
+        "SCAMERS",
+        "사기꾼들"
+      ],
+      "summary": [
+        "Says Rover takes $50 for a background check from sitters even if they never submit.",
+        "펫시터가 신청을 완료하지 않아도 배경조회 명목으로 50달러를 가져간다고 주장한다."
+      ],
+      "text": "Says Rover takes $50 for a background check from sitters even if they never submit.",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/rover-pet-sitters/id547320928",
+      "listingUrl": "https://apps.apple.com/us/app/rover-pet-sitters/id547320928",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "as-14934081212",
+      "companyId": "rover",
+      "company": "Rover",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This is a review for sitters",
+      "titleI18n": [
+        "This is a review for sitters",
+        "펫시터를 위한 후기"
+      ],
+      "summary": [
+        "A sitter says an $80 fee is taken on every booking and advises building a business elsewhere.",
+        "펫시터가 예약마다 최소 80달러 수수료가 빠진다며 다른 곳에서 사업하라고 권한다."
+      ],
+      "text": "A sitter says an $80 fee is taken on every booking and advises building a business elsewhere.",
+      "topic": "pricing",
+      "url": "https://apps.apple.com/us/app/rover-pet-sitters/id547320928",
+      "listingUrl": "https://apps.apple.com/us/app/rover-pet-sitters/id547320928",
+      "collectedAt": "2026-12-23"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "swimply",
+      "company": "Swimply",
+      "platform": "Trustpilot",
+      "rating": 4.6,
+      "reviewCount": 5454,
+      "url": "https://www.trustpilot.com/review/swimply.com",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 6.1,
+        "2": 1.5,
+        "3": 2.6,
+        "4": 5,
+        "5": 84.8
+      },
+      "notes": "TrustScore 4.6 from 5,454 reviews (5:4625, 4:273, 3:140, 2:82, 1:334). Closest model match: hourly rental of private yards (pools)."
+    },
+    {
+      "companyId": "swimply",
+      "company": "Swimply",
+      "platform": "App Store",
+      "rating": 4.81,
+      "reviewCount": 33839,
+      "url": "https://apps.apple.com/us/app/swimply-escape-locally/id1472785554",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.8079 from 33,839 ratings."
+    },
+    {
+      "companyId": "rover",
+      "company": "Rover",
+      "platform": "Trustpilot",
+      "rating": 4.5,
+      "reviewCount": 36872,
+      "url": "https://www.trustpilot.com/review/rover.com",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 7,
+        "2": 1.4,
+        "3": 2.3,
+        "4": 5.4,
+        "5": 83.8
+      },
+      "notes": "TrustScore 4.5 from 36,872 reviews (5:30896, 4:1987, 3:865, 2:533, 1:2591). Largest pet-services marketplace; benchmark for marketplace trust and fees."
+    },
+    {
+      "companyId": "rover",
+      "company": "Rover",
+      "platform": "App Store",
+      "rating": 4.89,
+      "reviewCount": 532381,
+      "url": "https://apps.apple.com/us/app/rover-pet-sitters/id547320928",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.886 from 532,381 ratings."
+    },
+    {
+      "companyId": "rome",
+      "company": "Rome",
+      "platform": "App Store",
+      "rating": 4.76,
+      "reviewCount": 85,
+      "url": "https://apps.apple.com/us/app/rome-private-dog-yards/id6446161528",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.76 from 85 ratings. Direct competitor positioned on no-membership, pay-per-visit booking."
+    },
+    {
+      "companyId": "rome",
+      "company": "Rome",
+      "platform": "Google Play",
+      "rating": 3.82,
+      "reviewCount": 28,
+      "url": "https://play.google.com/store/apps/details?id=com.theromeapp",
+      "collectedAt": "2026-12-23",
+      "notes": "AggregateRating in Play Store JSON-LD: 3.8214 from 28 ratings."
+    },
+    {
+      "companyId": "dogpack",
+      "company": "DogPack",
+      "platform": "App Store",
+      "rating": 4.8,
+      "reviewCount": 1273,
+      "url": "https://apps.apple.com/us/app/dogpack-dog-parks-places/id1586080273",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.7965 from 1,273 ratings. Dog park locator app (public parks), adjacent category."
+    },
+    {
+      "companyId": "bringfido",
+      "company": "BringFido",
+      "platform": "App Store",
+      "rating": 4.91,
+      "reviewCount": 47208,
+      "url": "https://apps.apple.com/us/app/bringfido/id682820712",
+      "collectedAt": "2026-12-23",
+      "notes": "Apple iTunes lookup: averageUserRating 4.913 from 47,208 ratings. Pet-friendly travel directory with dog parks."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-23",
+    "pages": [],
+    "counts": {
+      "swimply": 8,
+      "rover": 7
+    }
+  },
+  "brandLogos": {
+    "sniffspot": "/brand/agent-mochi.webp",
+    "swimply": "",
+    "rover": "",
+    "rome": "",
+    "dogpack": "",
+    "bringfido": ""
+  },
+  "names": {
+    "sniffspot": "Sniffspot",
+    "swimply": "Swimply",
+    "rover": "Rover",
+    "rome": "Rome",
+    "dogpack": "DogPack",
+    "bringfido": "BringFido"
+  },
+  "profiles": {
+    "sniffspot": {
+      "model": [
+        "Pet care marketplace · private dog park rental (subscription marketplace)",
+        "반려동물 케어 마켓플레이스 · 프라이빗 도그파크 시간제 대여(구독형)"
+      ],
+      "price": [
+        "From $20/mo",
+        "시작가 $20/mo"
+      ],
+      "priceUrl": "https://www.sniffspot.com/membership",
+      "difference": [
+        "Sniffspot is a peer-to-peer marketplace where dog owners rent private, fully fenced yards, fields, trails and pools by the hour, sold as a credit-based membership subscription.",
+        "Sniffspot은 반려견 보호자가 개인 소유의 마당·필드·산책로·수영장을 시간 단위로 빌려 쓰는 '개 공원계의 에어비앤비' 마켓플레이스로, 크레딧 기반 멤버십 구독으로 판매한다."
+      ]
+    }
+  },
+  "ownId": "sniffspot"
+}

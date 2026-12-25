@@ -1,0 +1,709 @@
+{
+  "checkedAt": "2026-12-23",
+  "contentPages": [
+    [
+      "Home — Rent safe and private dog parks hosted by locals",
+      "홈 — 동네 호스트의 안전한 프라이빗 도그파크 대여",
+      "https://www.sniffspot.com/"
+    ],
+    [
+      "Explore spots (search & map of private dog parks)",
+      "스팟 탐색(프라이빗 도그파크 검색·지도)",
+      "https://www.sniffspot.com/listings"
+    ],
+    [
+      "Membership pricing — Bronze / Silver / Gold credit tiers",
+      "멤버십 요금 — 브론즈·실버·골드 크레딧 티어",
+      "https://www.sniffspot.com/membership"
+    ],
+    [
+      "Become a host — earn up to $3,000/month",
+      "호스트 되기 — 월 최대 $3,000 수익",
+      "https://www.sniffspot.com/host"
+    ],
+    [
+      "Dog Playdates — playmate finder",
+      "도그 플레이데이트 — 놀이 친구 찾기",
+      "https://www.sniffspot.com/dog-playdates"
+    ],
+    [
+      "Dog trainers — trainer pilot program (no membership required)",
+      "훈련사 — 트레이너 파일럿 프로그램(멤버십 불필요)",
+      "https://www.sniffspot.com/trainers"
+    ],
+    [
+      "Blog — dog training, reactivity, enrichment, breed guides",
+      "블로그 — 훈련·반응성·풍요화·견종 가이드",
+      "https://www.sniffspot.com/blog"
+    ],
+    [
+      "Help Center — guest and host FAQ",
+      "헬프센터 — 게스트·호스트 FAQ",
+      "https://help.sniffspot.com/"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Swimply",
+      "price": "—",
+      "free": [
+        "Hourly private-space rental marketplace (pools, backyards) that is absorbing Rome's dog-yard inventory after Rome shut its bookings.",
+        "수영장·마당 시간제 대여 마켓플레이스. Rome이 예약을 종료한 뒤 그 도그야드 물량이 Swimply로 옮겨가는 중."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.theromeapp.com/",
+      "note": [
+        "Hourly private-space rental marketplace (pools, backyards) that is absorbing Rome's dog-yard inventory after Rome shut its bookings.",
+        "수영장·마당 시간제 대여 마켓플레이스. Rome이 예약을 종료한 뒤 그 도그야드 물량이 Swimply로 옮겨가는 중."
+      ]
+    },
+    {
+      "name": "Rome",
+      "price": "No membership; pay per booking",
+      "free": [
+        "Seattle-based 'no membership required' pay-per-booking dog yard marketplace; homepage now states bookings have ended and yards are moving to Swimply.",
+        "시애틀 기반 '멤버십 없이 예약별 결제' 도그야드 마켓플레이스. 현재 홈페이지에 예약 종료·Swimply로 이전 안내가 걸려 있음."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.theromeapp.com/",
+      "note": [
+        "Seattle-based 'no membership required' pay-per-booking dog yard marketplace; homepage now states bookings have ended and yards are moving to Swimply.",
+        "시애틀 기반 '멤버십 없이 예약별 결제' 도그야드 마켓플레이스. 현재 홈페이지에 예약 종료·Swimply로 이전 안내가 걸려 있음."
+      ]
+    },
+    {
+      "name": "Lucky Backyards",
+      "price": "—",
+      "free": [
+        "Backyard/pool/fire-pit rental marketplace with a dog-yards category and a Sniffspot comparison page.",
+        "마당·수영장·불멍 공간 대여 마켓플레이스. 도그야드 카테고리를 두고 Sniffspot 비교 페이지까지 운영."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://luckybackyards.com/",
+      "note": [
+        "Backyard/pool/fire-pit rental marketplace with a dog-yards category and a Sniffspot comparison page.",
+        "마당·수영장·불멍 공간 대여 마켓플레이스. 도그야드 카테고리를 두고 Sniffspot 비교 페이지까지 운영."
+      ]
+    },
+    {
+      "name": "BreederHQ Marketplace",
+      "price": "No per-booking commission (host); no guest membership",
+      "free": [
+        "Private dog parks, training fields and swim spots marketplace; markets 'no per-booking commission' and no guest membership against Sniffspot.",
+        "도그파크·훈련장·수영장 대여 마켓. '예약 수수료 0, 게스트 멤버십 불필요'로 Sniffspot과 정면 비교."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://breederhq.com/for-providers/dog-parks",
+      "note": [
+        "Private dog parks, training fields and swim spots marketplace; markets 'no per-booking commission' and no guest membership against Sniffspot.",
+        "도그파크·훈련장·수영장 대여 마켓. '예약 수수료 0, 게스트 멤버십 불필요'로 Sniffspot과 정면 비교."
+      ]
+    },
+    {
+      "name": "RuffRuff Let's Play",
+      "price": "Free to browse; Sniffspot listed at $5-$25 per visit",
+      "free": [
+        "Dog-life app combining public park finder, pet services and private rental yards; publishes head-to-head Sniffspot comparison pages.",
+        "공공 공원 찾기·펫 서비스·프라이빗 마당 대여를 합친 도그 라이프 앱. Sniffspot 비교 글을 다수 게시."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://ruffruffletsplay.com/blog/ruffruff-lets-play-vs-sniffspot",
+      "note": [
+        "Dog-life app combining public park finder, pet services and private rental yards; publishes head-to-head Sniffspot comparison pages.",
+        "공공 공원 찾기·펫 서비스·프라이빗 마당 대여를 합친 도그 라이프 앱. Sniffspot 비교 글을 다수 게시."
+      ]
+    },
+    {
+      "name": "Pawground",
+      "price": "—",
+      "free": [
+        "Private fenced yard rental by the hour with 'no membership fees'; small inventory, US (St. Petersburg, FL listings).",
+        "멤버십 없이 시간제로 빌리는 프라이빗 마당 대여. 미국 소규모 재고(플로리다 세인트피터즈버그 등)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://pawground.app/private-parks",
+      "note": [
+        "Private fenced yard rental by the hour with 'no membership fees'; small inventory, US (St. Petersburg, FL listings).",
+        "멤버십 없이 시간제로 빌리는 프라이빗 마당 대여. 미국 소규모 재고(플로리다 세인트피터즈버그 등)."
+      ]
+    },
+    {
+      "name": "Fetchly",
+      "price": "From $12/hr (example listing)",
+      "free": [
+        "Canadian 'private dog parks you can book by the hour' with 'No memberships' messaging, identity-verified hosts and two-way reviews.",
+        "캐나다의 시간제 프라이빗 도그파크 예약 서비스. '멤버십 없음'을 전면에 내세우고 호스트 신원인증·양방향 리뷰를 강조."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://fetchly.ca/",
+      "note": [
+        "Canadian 'private dog parks you can book by the hour' with 'No memberships' messaging, identity-verified hosts and two-way reviews.",
+        "캐나다의 시간제 프라이빗 도그파크 예약 서비스. '멤버십 없음'을 전면에 내세우고 호스트 신원인증·양방향 리뷰를 강조."
+      ]
+    },
+    {
+      "name": "Sniffspace",
+      "price": "—",
+      "free": [
+        "Australian marketplace for private secure dog fields booked by the hour (site returned 403 to automated fetch, positioning read from its how-it-works page).",
+        "호주 시장의 프라이빗 도그필드 시간제 예약 마켓. 자동 요청은 403으로 막혀 how-it-works 페이지만 확인."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.sniffspace.com.au/how-it-works",
+      "note": [
+        "Australian marketplace for private secure dog fields booked by the hour (site returned 403 to automated fetch, positioning read from its how-it-works page).",
+        "호주 시장의 프라이빗 도그필드 시간제 예약 마켓. 자동 요청은 403으로 막혀 how-it-works 페이지만 확인."
+      ]
+    },
+    {
+      "name": "WagAway",
+      "price": "—",
+      "free": [
+        "UK launch (March 2026) pitching private fields and urban gardens by the hour as the 'Airbnb for dog spaces'.",
+        "2026년 3월 론칭한 영국 서비스. 프라이빗 필드와 도심 정원을 시간제로 빌려주는 '강아지 공간의 에어비앤비'."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://newsbywire.com/wagaway-launches-the-airbnb-for-dog-spaces-allowing-dog-owners-to-rent-private-fields-and-gardens",
+      "note": [
+        "UK launch (March 2026) pitching private fields and urban gardens by the hour as the 'Airbnb for dog spaces'.",
+        "2026년 3월 론칭한 영국 서비스. 프라이빗 필드와 도심 정원을 시간제로 빌려주는 '강아지 공간의 에어비앤비'."
+      ]
+    },
+    {
+      "name": "Paddock Hire",
+      "price": "1% per booking (host)",
+      "free": [
+        "UK paddock-listing platform for dog walkers; hosts pay 1% per booking, 14-day free trial.",
+        "영국 패독 등록 플랫폼. 호스트가 예약당 1%만 부담하고 14일 무료체험을 제공."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://paddock-hire.co.uk/",
+      "note": [
+        "UK paddock-listing platform for dog walkers; hosts pay 1% per booking, 14-day free trial.",
+        "영국 패독 등록 플랫폼. 호스트가 예약당 1%만 부담하고 14일 무료체험을 제공."
+      ]
+    },
+    {
+      "name": "DogOasis",
+      "price": "From CHF 42/hr",
+      "free": [
+        "Swiss marketplace for fenced dog parks, training grounds and indoor halls by the hour (listings from CHF 42/hr).",
+        "스위스의 펜스 도그파크·훈련장·실내 홀 시간제 예약 마켓(시간당 CHF 42부터)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://dogoasis.ch/en",
+      "note": [
+        "Swiss marketplace for fenced dog parks, training grounds and indoor halls by the hour (listings from CHF 42/hr).",
+        "스위스의 펜스 도그파크·훈련장·실내 홀 시간제 예약 마켓(시간당 CHF 42부터)."
+      ]
+    },
+    {
+      "name": "Rover",
+      "price": "—",
+      "free": [
+        "Largest US pet-services marketplace (boarding, sitting, walking); competes for the same dog-owner wallet but not for hourly yard rental.",
+        "미국 최대 반려동물 서비스 마켓(호텔링·돌봄·산책). 같은 견주 지갑을 두고 경쟁하지만 시간제 마당 대여는 아님."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://rover.com/",
+      "note": [
+        "Largest US pet-services marketplace (boarding, sitting, walking); competes for the same dog-owner wallet but not for hourly yard rental.",
+        "미국 최대 반려동물 서비스 마켓(호텔링·돌봄·산책). 같은 견주 지갑을 두고 경쟁하지만 시간제 마당 대여는 아님."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Sniffspot = Greed",
+        "Sniffspot = Greed"
+      ],
+      "url": "https://www.reddit.com/r/sniffspotcommunity/comments/1yn0tkq/sniffspot_greed/",
+      "note": [
+        "Post titled Sniffspot = Greed, complaining about the money model.",
+        "제목 그대로 ‘스니프스팟 = 탐욕’이라며 돈 버는 방식을 비판하는 글."
+      ]
+    },
+    {
+      "title": [
+        "What just happened?",
+        "What just happened?"
+      ],
+      "url": "https://www.reddit.com/r/sniffspotcommunity/comments/1y3qzu8/what_just_happened/",
+      "note": [
+        "Users ask what just happened after a change to the platform.",
+        "플랫폼 변경 후 무슨 일이 있었는지 사용자들이 묻는 글."
+      ]
+    },
+    {
+      "title": [
+        "Anyone here use Sniffspot or private dog parks?",
+        "Anyone here use Sniffspot or private dog parks?"
+      ],
+      "url": "https://www.reddit.com/r/dogs/comments/1xql8d6/anyone_here_use_sniffspot_or_private_dog_parks/",
+      "note": [
+        "Rare positive cross-community thread where owners share weekly Sniffspot routines and prices of $11-$18 an hour.",
+        "매주 스니프스팟을 이용한다는 견주들이 시간당 11~18달러 가격과 이용 루틴을 공유하는 드문 긍정 스레드."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/sniffspot",
+      "kind": [
+        "Official company page",
+        "공식 회사 페이지"
+      ]
+    },
+    {
+      "name": "App Store",
+      "url": "https://apps.apple.com/us/app/sniffspot/id1437699295",
+      "kind": [
+        "App listing (4.9, 26K ratings)",
+        "앱 스토어(4.9, 2.6만 평가)"
+      ]
+    },
+    {
+      "name": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.sniffspot",
+      "kind": [
+        "App listing",
+        "구글 플레이 앱"
+      ]
+    },
+    {
+      "name": "Trustpilot",
+      "url": "https://www.trustpilot.com/review/sniffspot.com",
+      "kind": [
+        "Review profile (4.4, 149 reviews)",
+        "리뷰 프로필(4.4점, 149건)"
+      ]
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/sniffspots/",
+      "kind": [
+        "Official profile",
+        "공식 계정"
+      ]
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@sniffspot",
+      "kind": [
+        "Official profile",
+        "공식 계정"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Ask two questions before the tier table",
+        "등급 표 앞에 질문 두 개"
+      ],
+      "body": [
+        "The pricing page opens with three cards (Bronze $20 for 1-2 visits a month, Silver $60 for 4-5, Gold $120 for 8-9) and asks newcomers to pick from visit frequency while noting most visits cost 10-20 credits. Nothing helps a first-time visitor estimate their own visits.",
+        "가격 페이지는 Bronze $20(월 1~2회), Silver $60(월 4~5회), Gold $120(월 8~9회) 세 카드로 시작해 방문 빈도로 고르라고 하면서 대부분 방문이 10~20크레딧이라고 적어 둡니다. 첫 방문자가 자기 방문 횟수를 가늠하게 돕는 장치는 없습니다."
+      ],
+      "hypothesis": [
+        "A two-question visit-frequency quiz that recommends one tier lifts trial starts per membership page view.",
+        "방문 빈도를 묻는 두 문항 퀴즈로 등급 하나를 추천하면 가격 페이지 조회당 체험 시작이 늘어난다."
+      ],
+      "test": [
+        "50/50 split on the membership page for 14 days or 3,000 visitors per arm; control is the current tier table.",
+        "멤버십 페이지에서 14일간 또는 군당 3,000명까지 반반 비교, 대조군은 현재 등급 표."
+      ],
+      "kpi": [
+        "trial_start per membership view, +8% relative",
+        "가격 페이지 조회당 체험 시작 8% 상대 상승"
+      ],
+      "guardrail": [
+        "Checkout starts per view do not fall and first-month cancellation stays flat.",
+        "조회당 결제 진입이 줄지 않고 첫 달 해지율이 유지되어야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing",
+          "membership-tiers"
+        ],
+        "reviewTopics": [
+          "which tier",
+          "how many credits"
+        ],
+        "keywords": [
+          "sniffspot membership cost",
+          "sniffspot credits explained",
+          "private dog park membership"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Remind members before credits expire",
+        "크레딧 만료 전에 알림 보내기"
+      ],
+      "body": [
+        "Credits are valid for two more months after they are issued and monthly billing refreshes credits on the 1st, yet the public FAQ mentions no reminder before expiry. A member who forgets a month quietly pays for credits they never spend.",
+        "크레딧은 발급 후 두 달 더 유효하고 월간 결제는 매달 1일에 갱신되는데, 공개 FAQ에는 만료 전 알림이 있다는 말이 없습니다. 한 달을 잊은 회원은 쓰지 못한 크레딧 값을 조용히 치릅니다."
+      ],
+      "hypothesis": [
+        "A reminder seven days before expiry, showing bookable spots nearby, lifts redemptions in the final expiry month and repeat bookings.",
+        "만료 7일 전에 예약 가능한 근처 스팟을 보여 주는 알림을 보내면 만료 마지막 달 사용과 재예약이 늘어난다."
+      ],
+      "test": [
+        "Holdout over 4 weeks: 10% of members with expiring credits get no reminder; the rest get email and push.",
+        "4주 홀드아웃: 만료 예정 크레딧이 있는 회원 10%에게 알림을 보내지 않고 나머지에게 이메일·푸시를 보냅니다."
+      ],
+      "kpi": [
+        "Credits redeemed in the final expiry window, +15% relative",
+        "만료 마지막 구간 크레딧 사용 15% 상대 상승"
+      ],
+      "guardrail": [
+        "Email unsubscribe and complaint rate do not rise.",
+        "이메일 수신거부와 불만 비율이 오르지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "credits",
+          "retention"
+        ],
+        "reviewTopics": [
+          "credits expire",
+          "unused credits"
+        ],
+        "keywords": [
+          "sniffspot credits expire",
+          "sniffspot membership worth it",
+          "sniffspot credits how many"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Show a bookable spot inside the trial",
+        "체험 크레딧으로 예약되는 스팟 보여주기"
+      ],
+      "body": [
+        "The 7-day trial includes 10 bonus credits, but most visits cost 10-20 credits, so a new member's first pick can cost more than the bonus and the trial ends without a booking. The trial welcome does not foreground spots that fit the bonus.",
+        "7일 체험은 보너스 크레딧 10개를 주지만 대부분 방문은 10~20크레딧이라, 첫 선택 스팟이 보너스보다 비쌀 수 있고 예약 없이 체험이 끝납니다. 체험 환영 화면은 보너스로 예약되는 스팟을 앞에 보여 주지 않습니다."
+      ],
+      "hypothesis": [
+        "Recommending spots bookable within the 10 bonus credits lifts trial-to-paid conversion.",
+        "보너스 10크레딧으로 예약 가능한 스팟을 추천하면 체험에서 유료 전환이 오른다."
+      ],
+      "test": [
+        "50/50 split for new trial signups over 21 days (three trial cycles); control gets the current welcome.",
+        "신규 체험 가입자를 21일(체험 3주기) 동안 반반 비교, 대조군은 현재 환영 화면."
+      ],
+      "kpi": [
+        "trial start to paid membership conversion, +10% relative",
+        "체험 시작에서 유료 회원 전환 10% 상대 상승"
+      ],
+      "guardrail": [
+        "Trial-end cancellations and 14-day refunds do not increase.",
+        "체험 종료 해지와 14일 환불이 늘지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "trial",
+          "onboarding"
+        ],
+        "reviewTopics": [
+          "free trial",
+          "how credits work"
+        ],
+        "keywords": [
+          "sniffspot free trial",
+          "sniffspot how it works",
+          "sniffspot membership review"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Surface the extra dog discount at booking",
+        "예약 화면에 추가 반려견 할인 보여주기"
+      ],
+      "body": [
+        "Booking for more than one dog costs 50% less for each additional dog, but that rule lives deep in the membership FAQ and not on the booking sheet. Multi-dog households, the members most likely to visit often, cannot see their savings while choosing a spot.",
+        "두 마리 이상 예약하면 추가 반려견마다 50% 할인이 되지만 이 규칙은 멤버십 FAQ 깊은 곳에만 있고 예약 화면에는 없습니다. 자주 방문할 가능성이 가장 큰 다견 가구가 스팟을 고르는 동안 할인을 볼 수 없습니다."
+      ],
+      "hypothesis": [
+        "Showing the additional-dog discount on the booking sheet raises the share of bookings with two or more dogs.",
+        "예약 화면에 추가 반려견 할인을 표시하면 2마리 이상 예약의 비중이 오른다."
+      ],
+      "test": [
+        "50/50 split on the booking sheet for 14 days; control keeps the current price summary.",
+        "예약 화면에서 14일간 반반 비교, 대조군은 현재 가격 요약."
+      ],
+      "kpi": [
+        "Share of bookings with 2+ dogs and credits spent per completed booking",
+        "2마리 이상 예약 비중과 완료 예약당 크레딧 사용"
+      ],
+      "guardrail": [
+        "Average credits per dog-hour does not fall.",
+        "반려견·시간당 평균 크레딧이 떨어지지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "booking",
+          "pricing"
+        ],
+        "reviewTopics": [
+          "multiple dogs",
+          "discount"
+        ],
+        "keywords": [
+          "sniffspot multiple dogs",
+          "sniffspot member discount",
+          "dog park rental by hour"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Show member savings on spot cards",
+        "스팟 카드에 회원 할인 표시"
+      ],
+      "body": [
+        "Member discounts exist as a green checkmark and a filter on spot search, but a signed-out visitor comparing spots has no reason to start a trial. The discount filter only helps someone who already knows members save.",
+        "회원 할인은 스팟 검색의 초록 체크와 필터로 존재하지만, 로그아웃 방문자가 스팟을 비교할 때는 체험을 시작할 이유가 없습니다. 할인 필터는 회원이 아낀다는 걸 이미 아는 사람에게만 도움이 됩니다."
+      ],
+      "hypothesis": [
+        "Badging spots with member savings on guest search cards lifts trial starts per spot view.",
+        "비회원 검색 카드에 회원 절약액 배지를 붙이면 스팟 조회당 체험 시작이 늘어난다."
+      ],
+      "test": [
+        "50/50 split on signed-out search results for 14 days; control keeps the current cards.",
+        "비회원 검색 결과에서 14일간 반반 비교, 대조군은 현재 카드."
+      ],
+      "kpi": [
+        "trial_start per signed-out spot view, +10% relative",
+        "비회원 스팟 조회당 체험 시작 10% 상대 상승"
+      ],
+      "guardrail": [
+        "Booking clicks from guests do not fall.",
+        "비회원 예약 클릭이 줄지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing",
+          "member-discount"
+        ],
+        "reviewTopics": [
+          "member discount",
+          "worth it"
+        ],
+        "keywords": [
+          "sniffspot member discount",
+          "sniffspot promo code",
+          "private dog park near me"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Pilot a give-credit referral invite",
+        "크레딧 주는 추천 초대 시범"
+      ],
+      "body": [
+        "No referral offer appears on Sniffspot's public pages, and the posting names referrals as one of the growth loops to develop. Dog owners are a word-of-mouth audience, so invites are a cheap loop to test.",
+        "Sniffspot 공개 페이지에는 추천 제도가 보이지 않고, 공고는 추천을 개발할 성장 루프 중 하나로 꼽습니다. 반려견 보호자는 입소문이 큰 집단이라 초대는 저렴하게 시험할 수 있는 루프입니다."
+      ],
+      "hypothesis": [
+        "A give-credit get-credit invite lifts net new members per active member without cutting first-month margin.",
+        "크레딧 주고받는 초대가 첫 달 마진을 깎지 않으면서 활성 회원당 신규 회원을 늘린다."
+      ],
+      "test": [
+        "10% rollout pilot for 3 weeks against the remaining 90%; invited friends get bonus credits on first booking.",
+        "3주간 10% 시범을 나머지 90%와 비교; 초대받은 친구는 첫 예약 때 보너스 크레딧."
+      ],
+      "kpi": [
+        "Invites sent per active member and referred first-booking rate",
+        "활성 회원당 초대 수와 추천 회원 첫 예약률"
+      ],
+      "guardrail": [
+        "Credit cost per referred member stays under first-month margin.",
+        "추천 회원 한 명당 크레딧 비용이 첫 달 마진 아래여야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "referral"
+        ],
+        "reviewTopics": [
+          "refer a friend",
+          "invite"
+        ],
+        "keywords": [
+          "sniffspot referral",
+          "sniffspot invite code",
+          "dog park membership gift"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "sniffspot|sniff spot|sniffspots|sniffsport"
+    },
+    {
+      "id": "private-park",
+      "name": [
+        "Private dog park rental",
+        "프라이빗 반려견 공원 임대"
+      ],
+      "color": "#1685e5",
+      "match": "(private dog (park|parks)|off.leash (dog )?(park|area|rental)|rent a (back)?yard for dogs|dog park rental|hourly dog park)"
+    },
+    {
+      "id": "city",
+      "name": [
+        "Near me and city searches",
+        "내 주변·도시 검색"
+      ],
+      "color": "#ca6720",
+      "match": "((dog park|dog run|yard) near me|(los angeles|san diego|portland|seattle|denver|phoenix|atlanta|chicago|dallas|asheville|nashville) (dog|yard|park))"
+    },
+    {
+      "id": "park-types",
+      "name": [
+        "Park types",
+        "공원 유형"
+      ],
+      "color": "#7954bc",
+      "match": "(dog (water park|hiking trail|agility|beach|swimming pool|field)|indoor dog park|fenced dog park|small dog park)"
+    },
+    {
+      "id": "reactive",
+      "name": [
+        "Reactive dogs and playdates",
+        "반응성 반려견·플레이데이트"
+      ],
+      "color": "#d14b68",
+      "match": "(reactive dog|dog reactivity|leash reactive|dog playdate|dog sociali[sz]ation)"
+    },
+    {
+      "id": "hosting",
+      "name": [
+        "Hosting and yard income",
+        "호스트·마당 수익"
+      ],
+      "color": "#0e7490",
+      "match": "(become a (dog park )?host|rent (out )?my (yard|land)|dog park business|host a sniffspot)"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#737373",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "private-park",
+    "city",
+    "park-types",
+    "reactive",
+    "hosting",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Membership, credits and billing",
+      "멤버십·크레딧·결제"
+    ],
+    "support": [
+      "Customer support speed and access",
+      "고객지원 응답 속도와 창구"
+    ],
+    "reliability": [
+      "App reliability and booking flow",
+      "앱 안정성과 예약 흐름"
+    ],
+    "onboarding": [
+      "First-run confusion and filters",
+      "첫 사용 혼란과 필터"
+    ],
+    "value": [
+      "Freedom and safety for reactive dogs",
+      "반응성 강한 개의 자유와 안전"
+    ],
+    "trust": [
+      "Host vetting, scams and unauthorized charges",
+      "호스트 검증·사기·무단 결제"
+    ],
+    "eligibility": [
+      "Region and coverage eligibility",
+      "지역·커버리지 자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

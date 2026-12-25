@@ -1,0 +1,116 @@
+{
+  "collectedAt": "2026-12-23",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/sniffspot-com",
+  "crosscheck": "https://www.similarweb.com/website/sniffspot.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 331250,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 346690,
+      "mom": 4.66
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      42.3
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      29.1
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      11.9
+    ],
+    [
+      "Social",
+      "소셜",
+      6.1
+    ],
+    [
+      "Email",
+      "이메일",
+      4.3
+    ],
+    [
+      "Referrals",
+      "추천(레퍼럴)",
+      3.4
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      1.6
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      1.2
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      85.7
+    ],
+    [
+      "Canada",
+      "캐나다",
+      4.1
+    ],
+    [
+      "Australia",
+      "호주",
+      1.6
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      1.1
+    ],
+    [
+      "Vietnam",
+      "베트남",
+      0.9
+    ],
+    [
+      "Others",
+      "기타",
+      6.6
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 143,
+    "pagesPerVisit": 2.88,
+    "bounceRate": 47.37
+  },
+  "funnelSource": "https://wellfound.com/jobs/5034768-growth-product-manager",
+  "terms": "https://www.sniffspot.com/membership",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/sniffspot.com/overview/"
+  },
+  "targets": {
+    "visits": 400000,
+    "bounceRate": 42,
+    "referralAI": 5
+  },
+  "baselineVisits": 346690
+}

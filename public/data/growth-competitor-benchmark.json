@@ -1,0 +1,115 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Sniffspot",
+      "domain": "sniffspot.com",
+      "visits": 346690,
+      "mom": 4.66,
+      "search": 42.3,
+      "direct": 29.1,
+      "source": "https://vaneform.com/e/sniffspot-com",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Swimply",
+      "domain": "swimply.com",
+      "visits": 239000,
+      "mom": -17.79,
+      "search": 29.8,
+      "direct": 55.2,
+      "source": "https://vaneform.com/e/swimply-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Hourly private-space rental marketplace (pools, backyards) that is absorbing Rome's dog-yard inventory after Rome shut its bookings."
+    },
+    {
+      "name": "BreederHQ Marketplace",
+      "domain": "breederhq.com",
+      "visits": 595,
+      "mom": null,
+      "search": 29.4,
+      "direct": 40.1,
+      "source": "https://vaneform.com/e/breederhq-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Private dog parks, training fields and swim spots marketplace; markets 'no per-booking commission' and no guest membership against Sniffspot."
+    },
+    {
+      "name": "RuffRuff Let's Play",
+      "domain": "ruffruffletsplay.com",
+      "visits": 3930,
+      "mom": 129.51,
+      "search": 29.8,
+      "direct": 39.9,
+      "source": "https://vaneform.com/e/ruffruffletsplay-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Dog-life app combining public park finder, pet services and private rental yards; publishes head-to-head Sniffspot comparison pages."
+    },
+    {
+      "name": "Pawground",
+      "domain": "pawground.app",
+      "visits": 173,
+      "mom": -82.38,
+      "search": 27.1,
+      "direct": 33.4,
+      "source": "https://vaneform.com/e/pawground-app",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Private fenced yard rental by the hour with 'no membership fees'; small inventory, US (St. Petersburg, FL listings)."
+    },
+    {
+      "name": "Rover",
+      "domain": "rover.com",
+      "visits": 6580000,
+      "mom": -2.1,
+      "search": 20.7,
+      "direct": 45.4,
+      "source": "https://vaneform.com/e/rover-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Largest US pet-services marketplace (boarding, sitting, walking); competes for the same dog-owner wallet but not for hourly yard rental."
+    },
+    {
+      "name": "Wag!",
+      "domain": "wagwalking.com",
+      "visits": 798010,
+      "mom": -13.08,
+      "search": 42.8,
+      "direct": 32.4,
+      "source": "https://vaneform.com/e/wagwalking-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Dog walking and overnight care marketplace; brand-search overlap with dog-owning searchers."
+    },
+    {
+      "name": "BringFido",
+      "domain": "bringfido.com",
+      "visits": 695930,
+      "mom": -19.34,
+      "search": 53.3,
+      "direct": 33.1,
+      "source": "https://vaneform.com/e/bringfido-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Dog travel directory (pet-friendly hotels, parks, beaches); owns the 'dog-friendly near me' search demand Sniffspot also targets."
+    },
+    {
+      "name": "Hipcamp",
+      "domain": "hipcamp.com",
+      "visits": 1800000,
+      "mom": -32.86,
+      "search": 38.6,
+      "direct": 32.3,
+      "source": "https://vaneform.com/e/hipcamp-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Private land and outdoor-stay rental marketplace; same land-monetization supply model, different buyer."
+    }
+  ]
+}
